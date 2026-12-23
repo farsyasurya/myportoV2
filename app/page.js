@@ -3,17 +3,18 @@ import TechStackMarquee from '@/components/TechStack';
 import Experience from '@/components/Work';
 import Project from '@/components/Project';
 import Contact from '@/components/Contact';
+import JsonLd from '@/components/JsonLd';
 import Image from 'next/image';
-import { Mail, Download, MapPin, Code, FolderGit2 } from 'lucide-react';
+import { Mail, Download, MapPin, Code } from 'lucide-react';
 
 import profile from '@/data/profile';
 import skills from '@/data/skill';
-import experiences from '@/data/work';
 
 
 export default function Home() {
   return (
     <>
+      <JsonLd />
       <Navbar />
 
       <main className="min-h-screen bg-slate-100 dark:bg-[#0F1117] text-slate-700 dark:text-gray-300 antialiased selection:bg-blue-500/30 selection:text-white transition-colors duration-300">

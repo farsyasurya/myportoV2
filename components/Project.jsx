@@ -66,7 +66,13 @@ export default function Project() {
           >
             {/* Image */}
             <div className="relative h-40 bg-slate-100 dark:bg-gray-950 overflow-hidden">
-              <img src={project.image} alt={project.title} className="w-full h-full object-contain" />
+              <img
+                src={project.image}
+                alt={`${project.title} — ${project.description}`}
+                loading="lazy"
+                decoding="async"
+                className="w-full h-full object-contain"
+              />
             </div>
 
             {/* Content */}

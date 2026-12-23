@@ -68,10 +68,11 @@ return (
         {/* Baris Panggilan & Nama (Sejajar di desktop/tablet, vertikal di HP) */}
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
           <div className="sm:col-span-1">
-            <label className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
+            <label htmlFor="contact-title" className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
               Panggilan
             </label>
             <select
+              id="contact-title"
               name="title"
               value={form.title}
               onChange={handleChange}
@@ -86,10 +87,11 @@ return (
           </div>
 
           <div className="sm:col-span-2">
-            <label className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
+            <label htmlFor="contact-name" className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
               Nama
             </label>
             <input
+              id="contact-name"
               type="text"
               name="name"
               value={form.name}
@@ -102,10 +104,11 @@ return (
 
         {/* Input WhatsApp */}
         <div>
-          <label className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
+          <label htmlFor="contact-phone" className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
             Nomor WhatsApp <span className="text-slate-400 dark:text-gray-500 font-normal">(Opsional)</span>
           </label>
           <input
+            id="contact-phone"
             type="text"
             name="phone"
             value={form.phone}
@@ -117,10 +120,11 @@ return (
 
         {/* Input Pesan */}
         <div>
-          <label className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
+          <label htmlFor="contact-message" className="text-xs font-medium text-slate-700 dark:text-gray-300 mb-1.5 block">
             Pesan
           </label>
           <textarea
+            id="contact-message"
             rows={4}
             name="message"
             value={form.message}

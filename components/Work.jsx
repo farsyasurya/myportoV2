@@ -32,7 +32,7 @@ export default function Experience() {
                     <div className="flex gap-4 items-start">
                       {/* Ukuran Logo Diperkecil */}
                       <div className="w-12 h-12 md:w-14 md:h-14 rounded-lg bg-slate-100 dark:bg-white border border-slate-200/60 dark:border-transparent p-1.5 flex items-center justify-center shrink-0 shadow-sm">
-                        <img src={item.logo} alt={item.company} className="w-full h-full object-contain" />
+                        <img src={item.logo} alt={`${item.company} logo`} loading="lazy" decoding="async" className="w-full h-full object-contain" />
                       </div>
 
                       <div>
