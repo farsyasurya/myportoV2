@@ -13,7 +13,7 @@ const work = [
       "Create REST APIs and integrate.",
       "Optimize database queries.",
     ],
-    tech: ["Next.js", "MySQL", "Node.js", "Express", "Tailwind CSS"]
+    tech: ["Vue.js", "MySQL", "Node.js", "Perl", "Tailwind CSS", "Element plus"]
   },
   {
     id: 2,
