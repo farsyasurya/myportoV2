@@ -9,7 +9,7 @@ export default function sitemap() {
 
   return [
     {
-      url: siteUrl,
+      url: `${siteUrl}/`,
       lastModified,
       changeFrequency: "monthly",
       priority: 1,
