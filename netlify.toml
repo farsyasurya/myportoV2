@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "https://muhammadfarsyasurya.netlify.app/*"
+  to = "https://farsyasurya.my.id/:splat"
+  status = 301
+  force = true
